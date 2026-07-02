@@ -1,0 +1,24 @@
+{
+    "actorSpecification": 1,
+    "name": "real-estate-broker-scraper",
+    "title": "Real Estate Broker Lead Finder",
+    "description": "Extract B2B lead profiles of real estate agents, brokers, and agencies directly from Realtor.com directory pages.",
+    "version": "0.0",
+    "input": "./input_schema.json",
+    "dockerfile": "../Dockerfile",
+    "minMemoryMbytes": 256,
+    "maxMemoryMbytes": 1024,
+    "pricingModel": "PAY_PER_EVENT",
+    "pricingEvents": [
+        {
+            "eventName": "apify-actor-start",
+            "pricePerEvent": 0.00005,
+            "description": "Charged once when Actor starts"
+        },
+        {
+            "eventName": "lead-extracted",
+            "pricePerEvent": 0.0025,
+            "description": "Charged per Real Estate Broker lead successfully extracted"
+        }
+    ]
+}
