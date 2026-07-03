@@ -1,37 +1,40 @@
 {
-    "actorSpecification": 1,
-    "name": "real-estate-broker-scraper",
-    "title": "Real Estate Broker Lead Finder",
-    "description": "Extract B2B lead profiles of real estate agents, brokers, and agencies directly from Realtor.com directory pages.",
-    "version": "0.0",
-    "input": "./input_schema.json",
-    "dockerfile": "../Dockerfile",
-    "minMemoryMbytes": 1024,
-    "maxMemoryMbytes": 4096,
-    "pricingModel": "PAY_PER_EVENT",
-    "pricingEvents": [
-        {
-            "eventName": "apify-actor-start",
-            "pricePerEvent": 0.00005,
-            "description": "Charged once when Actor starts"
-        },
-        {
-            "eventName": "lead-extracted",
-            "pricePerEvent": 0.0025,
-            "description": "Charged per Real Estate Broker lead successfully extracted"
-        }
-    ],
-    "isPublic": true,
-    "seoTitle": "Real Estate Broker Lead Finder | Apify Actor",
-    "seoDescription": "Extract B2B lead profiles of real estate agents, brokers, and agencies directly from Realtor.com directory pages.",
-    "categories": [
-        "BUSINESS",
-        "DATA_EXTRACTION",
-        "LEAD_GENERATION"
-    ],
-    "defaultRunOptions": {
-        "build": "latest",
-        "timeoutSecs": 1800,
-        "memoryMbytes": 4096
+  "actorSpecification": 1,
+  "name": "real-estate-broker-scraper",
+  "title": "Real Estate Broker Lead Finder",
+  "description": "Extract B2B lead profiles of real estate agents, brokers, and agencies directly from Realtor.com directory pages.",
+  "version": "0.0",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "minMemoryMbytes": 1024,
+  "maxMemoryMbytes": 4096,
+  "pricingModel": "PAY_PER_EVENT",
+  "pricingEvents": [
+    {
+      "eventName": "apify-actor-start",
+      "pricePerEvent": 0.00005,
+      "description": "Charged once when Actor starts"
+    },
+    {
+      "eventName": "lead-extracted",
+      "pricePerEvent": 0.0025,
+      "description": "Charged per Real Estate Broker lead successfully extracted"
     }
+  ],
+  "isPublic": true,
+  "seoTitle": "Real Estate Broker Lead Finder | Apify Actor",
+  "seoDescription": "Extract B2B lead profiles of real estate agents, brokers, and agencies directly from Realtor.com directory pages.",
+  "categories": [
+    "BUSINESS",
+    "DATA_EXTRACTION",
+    "LEAD_GENERATION"
+  ],
+  "defaultRunOptions": {
+    "build": "latest",
+    "timeoutSecs": 1800,
+    "memoryMbytes": 4096
+  },
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
 }
