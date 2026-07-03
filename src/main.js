@@ -1,3 +1,4 @@
+import { armKillSwitch, disarmKillSwitch } from './utils/timeoutManager.js';
 import { Actor } from 'apify';
 import { CheerioCrawler, log } from 'crawlee';
 
@@ -139,7 +140,9 @@ try {
     log.info(`Starting Real Estate Broker Lead Finder for ${directoryUrls.length} start URLs...`);
     
     await crawler.addRequests(directoryUrls);
+    armKillSwitch(crawler);
     await crawler.run();
+    disarmKillSwitch();
 
     log.info(`🎉 Finished! Extracted ${totalLeadsExtracted} broker leads.`);
 } catch (error) {

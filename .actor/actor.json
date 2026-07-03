@@ -6,8 +6,8 @@
     "version": "0.0",
     "input": "./input_schema.json",
     "dockerfile": "../Dockerfile",
-    "minMemoryMbytes": 256,
-    "maxMemoryMbytes": 1024,
+    "minMemoryMbytes": 1024,
+    "maxMemoryMbytes": 4096,
     "pricingModel": "PAY_PER_EVENT",
     "pricingEvents": [
         {
@@ -20,5 +20,18 @@
             "pricePerEvent": 0.0025,
             "description": "Charged per Real Estate Broker lead successfully extracted"
         }
-    ]
+    ],
+    "isPublic": true,
+    "seoTitle": "Real Estate Broker Lead Finder | Apify Actor",
+    "seoDescription": "Extract B2B lead profiles of real estate agents, brokers, and agencies directly from Realtor.com directory pages.",
+    "categories": [
+        "BUSINESS",
+        "DATA_EXTRACTION",
+        "LEAD_GENERATION"
+    ],
+    "defaultRunOptions": {
+        "build": "latest",
+        "timeoutSecs": 1800,
+        "memoryMbytes": 4096
+    }
 }
